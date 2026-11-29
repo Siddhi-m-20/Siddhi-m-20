@@ -206,16 +206,16 @@ A part of my problem-solving and learning activities.
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 842 | 527 | 332 |
+| Current | 842 | 518 | 332 |
 | Best | 1376 | 767 | 1305 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| 4lexandermm | **siddhim76** | timeout ❌ | 28/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=7r/3r1ppp/2Qkpb2/3p4/4P3/4BP2/PP5P/2R3K1 b - - 4 26">Link</a> | Bullet |
-| **siddhim76** | uvreiz | win 🥇 | 28/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2k2bnr/p1p2ppp/1p2p3/8/3P4/2KBq3/PPP4P/R2Q4 b - - 2 20">Link</a> | Bullet |
-| Machandre | **siddhim76** | win 🥇 | 25/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r2qk2r/ppp2pp1/3b1np1/3P4/2B3P1/2NP1P2/PPP1n2P/R1B1K2R w KQkq - 0 12">Link</a> | Blitz |
-| Tony-Stark-741 | **siddhim76** | win 🥇 | 25/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2r5/6k1/6P1/8/3K4/1p6/8/8 w - - 1 60">Link</a> | Blitz |
-| **siddhim76** | E_k_tombe | win 🥇 | 25/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5R2/6P1/8/4k3/3p4/8/PPP4P/4K3 b - - 2 44">Link</a> | Blitz |
+| **siddhim76** | dravid2024 | checkmated ❌ | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r4rk1/ppp2p2/3b3p/6pK/2B3P1/1P5q/P4P2/3R1R2 w - - 2 27">Link</a> | Blitz |
+| **siddhim76** | Xyvenn1 | checkmated ❌ | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5rk1/1pp2pb1/1n4pp/pNKrPn2/8/1P3P1P/PB3P2/R4B1R w - - 9 21">Link</a> | Blitz |
+| saurabhuic | **siddhim76** | checkmated ❌ | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/p7/4R3/3Q4/4P1p1/3k4/PP6/3KR3 b - - 0 49">Link</a> | Blitz |
+| **siddhim76** | Toshpulatov-28 | checkmated ❌ | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=7r/p1k1bq2/2b3pK/4p2p/8/4P3/P4PPP/5B1R w - - 2 27">Link</a> | Blitz |
+| 1408Mohamed | **siddhim76** | win 🥇 | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/1p3P1p/2p2q2/1kP4p/4K3/8/8/8 w - - 2 43">Link</a> | Blitz |
 
 <!--END_SECTION:chessStats-->
 
