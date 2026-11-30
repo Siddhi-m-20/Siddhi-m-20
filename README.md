@@ -206,16 +206,16 @@ A part of my problem-solving and learning activities.
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 842 | 518 | 332 |
+| Current | 842 | 506 | 332 |
 | Best | 1376 | 767 | 1305 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
+| **siddhim76** | alexluserr | checkmated ❌ | 30/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5r1k/p5p1/2p4p/1p2p1qK/5p2/5P2/PP1RB1PP/7R w - - 1 34">Link</a> | Blitz |
 | **siddhim76** | dravid2024 | checkmated ❌ | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r4rk1/ppp2p2/3b3p/6pK/2B3P1/1P5q/P4P2/3R1R2 w - - 2 27">Link</a> | Blitz |
 | **siddhim76** | Xyvenn1 | checkmated ❌ | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5rk1/1pp2pb1/1n4pp/pNKrPn2/8/1P3P1P/PB3P2/R4B1R w - - 9 21">Link</a> | Blitz |
 | saurabhuic | **siddhim76** | checkmated ❌ | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/p7/4R3/3Q4/4P1p1/3k4/PP6/3KR3 b - - 0 49">Link</a> | Blitz |
 | **siddhim76** | Toshpulatov-28 | checkmated ❌ | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=7r/p1k1bq2/2b3pK/4p2p/8/4P3/P4PPP/5B1R w - - 2 27">Link</a> | Blitz |
-| 1408Mohamed | **siddhim76** | win 🥇 | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/1p3P1p/2p2q2/1kP4p/4K3/8/8/8 w - - 2 43">Link</a> | Blitz |
 
 <!--END_SECTION:chessStats-->
 
