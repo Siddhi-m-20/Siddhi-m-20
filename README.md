@@ -211,11 +211,11 @@ A part of my problem-solving and learning activities.
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **siddhim76** | alexluserr | checkmated ❌ | 30/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5r1k/p5p1/2p4p/1p2p1qK/5p2/5P2/PP1RB1PP/7R w - - 1 34">Link</a> | Blitz |
-| **siddhim76** | dravid2024 | checkmated ❌ | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r4rk1/ppp2p2/3b3p/6pK/2B3P1/1P5q/P4P2/3R1R2 w - - 2 27">Link</a> | Blitz |
-| **siddhim76** | Xyvenn1 | checkmated ❌ | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5rk1/1pp2pb1/1n4pp/pNKrPn2/8/1P3P1P/PB3P2/R4B1R w - - 9 21">Link</a> | Blitz |
-| saurabhuic | **siddhim76** | checkmated ❌ | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/p7/4R3/3Q4/4P1p1/3k4/PP6/3KR3 b - - 0 49">Link</a> | Blitz |
-| **siddhim76** | Toshpulatov-28 | checkmated ❌ | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=7r/p1k1bq2/2b3pK/4p2p/8/4P3/P4PPP/5B1R w - - 2 27">Link</a> | Blitz |
+| Kam322 | **siddhim76** | win 🥇 | 30/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/7p/5R2/8/4k3/8/5K2/5r1r w - - 1 56">Link</a> | Blitz |
+| sasikiran-dhavabalan | **siddhim76** | checkmated ❌ | 30/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/5QpR/8/8/6k1/5N2/3NKP1P/B5R1 b - - 6 34">Link</a> | Blitz |
+| **siddhim76** | darkeaagejeethe | timeout ❌ | 30/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/1k6/8/3K4/3B4/Np6/p7/3r4 w - - 2 55">Link</a> | Blitz |
+| **siddhim76** | jon_the_king | resigned ❌ | 30/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r2nkr2/p2ppp1p/2p2np1/8/1P1N2P1/2Nb2P1/7P/2B1K3 w kq - 1 16">Link</a> | Blitz |
+| LEOCAPIMOON | **siddhim76** | win 🥇 | 30/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/ppR4Q/4q3/2P1k3/PP1rn1p1/4N3/7P/2K5 w - - 4 40">Link</a> | Blitz |
 
 <!--END_SECTION:chessStats-->
 
