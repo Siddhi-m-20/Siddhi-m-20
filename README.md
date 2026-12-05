@@ -206,16 +206,16 @@ A part of my problem-solving and learning activities.
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 842 | 512 | 353 |
+| Current | 842 | 512 | 352 |
 | Best | 1376 | 767 | 1305 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| ALDOSOUZARUI | **siddhim76** | win 🥇 | 4/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4r3/ppp3pp/2k5/5b2/8/2P5/5P1P/1R1n1K2 w - - 2 34">Link</a> | Bullet |
-| **siddhim76** | EarnestCode5 | win 🥇 | 4/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=1r2kbnr/p1p2ppp/2B1p3/6B1/6Q1/2NP4/PPP2PPP/R3K2R b KQk - 2 13">Link</a> | Bullet |
-| **siddhim76** | DjanArzuman | win 🥇 | 4/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/7p/1p1k2p1/pP1q1p2/1P2bP1P/2K1R3/P7/8 b - - 3 37">Link</a> | Bullet |
-| antiamethyst | **siddhim76** | timeout ❌ | 4/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2k5/n1p1p2b/8/8/8/3P1P2/PPPK1P2/7R b - - 0 29">Link</a> | Bullet |
-| rustonohadi | **siddhim76** | win 🥇 | 3/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3r4/kB1b3p/P3p3/4b1p1/8/8/R3KPP1/1q6 w - - 0 38">Link</a> | Bullet |
+| **siddhim76** | shloksaroj2014 | win 🥇 | 5/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4rk2/ppp1rpQ1/7P/8/8/6P1/PP2p3/6K1 b - - 1 34">Link</a> | Blitz |
+| GM-henz | **siddhim76** | win 🥇 | 5/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=rn6/ppp2kpp/5p2/8/2b5/5N2/PP1R2PP/7K w - - 0 23">Link</a> | Blitz |
+| Diliar932 | **siddhim76** | win 🥇 | 4/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=rnb1k2N/pp2b2p/2p5/5p2/3P1PPn/2P4P/PP4qK/R1B1R3 w q - 3 23">Link</a> | Bullet |
+| Costanzoro | **siddhim76** | timeout ❌ | 4/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r4k2/ppp1b1pQ/1q3p1p/5P1P/3Pp3/2P1K3/P4P2/R4R2 b - - 3 24">Link</a> | Bullet |
+| **siddhim76** | vu2309 | checkmated ❌ | 4/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/3p2pk/2p1p2p/Q3P1q1/3P4/P4P1P/5r1K w - - 0 35">Link</a> | Blitz |
 
 <!--END_SECTION:chessStats-->
 
