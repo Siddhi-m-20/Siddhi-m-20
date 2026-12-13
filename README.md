@@ -206,16 +206,16 @@ A part of my problem-solving and learning activities.
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 842 | 502 | 376 |
+| Current | 842 | 512 | 370 |
 | Best | 1376 | 767 | 1305 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
+| **siddhim76** | coolRook01 | checkmated ❌ | 12/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6k1/p2R2pp/1pp5/8/8/8/PPq2PPP/4r1K1 w - - 0 24">Link</a> | Bullet |
+| manckl | **siddhim76** | win 🥇 | 12/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2k5/p4p1p/1r2b2p/PB6/3pP2N/5P2/2PK1P2/R7 w - - 1 29">Link</a> | Bullet |
+| **siddhim76** | HarryPotter00000000 | timeout ❌ | 12/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5b1r/ppk2ppp/8/8/7N/8/PP1B1PPP/n3R1K1 w - - 3 19">Link</a> | Bullet |
+| PVPchamp_2 | **siddhim76** | win 🥇 | 12/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/3K3p/5kp1/8/5P2/7q/8/8 w - - 0 43">Link</a> | Blitz |
 | **siddhim76** | Apostolos456 | abandoned  | 11/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r1b2k1r/pp1q3p/6p1/2pB1p2/8/5QP1/PPPP4/R1B2R1K w - - 1 19">Link</a> | Blitz |
-| prathmesh_1 | **siddhim76** | win 🥇 | 9/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2rr2k1/p4ppp/8/5P2/1bK4P/5b2/P7/8 w - - 1 37">Link</a> | Bullet |
-| axel5752 | **siddhim76** | resigned ❌ | 6/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/p5pp/1p6/3k1p2/8/1P2B1P1/PKP1rP1P/5R2 w - - 3 29">Link</a> | Bullet |
-| **siddhim76** | FavouriteOperator | win 🥇 | 6/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6k1/K5pp/1p6/8/1r5P/8/PP5P/7n b - - 0 32">Link</a> | Bullet |
-| **siddhim76** | chezz121 | checkmated ❌ | 6/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=rnb1B1r1/ppp5/4k3/1N6/4P2b/3P4/PP4qP/R6K w - - 4 28">Link</a> | Bullet |
 
 <!--END_SECTION:chessStats-->
 
