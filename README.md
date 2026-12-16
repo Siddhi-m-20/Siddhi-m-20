@@ -206,16 +206,16 @@ A part of my problem-solving and learning activities.
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 842 | 528 | 384 |
+| Current | 842 | 504 | 384 |
 | Best | 1376 | 767 | 1305 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| Cristop1234 | **siddhim76** | win 🥇 | 14/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/P1p5/1p6/8/7k/7p/2q4K w - - 0 63">Link</a> | Blitz |
-| **siddhim76** | LelloMonelloBello | win 🥇 | 14/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=rn3rk1/pp1n1ppp/8/8/2Bp1B2/3P4/PPP3PP/R2QK2R b KQ - 0 15">Link</a> | Blitz |
-| manhngoa4 | **siddhim76** | win 🥇 | 14/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r2qkb1r/pp1npp1p/2p2np1/3p4/8/2P3P1/PPNPPPBP/RNB1K2R w KQkq - 1 8">Link</a> | Bullet |
-| **siddhim76** | coolRook01 | checkmated ❌ | 12/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6k1/p2R2pp/1pp5/8/8/8/PPq2PPP/4r1K1 w - - 0 24">Link</a> | Bullet |
-| manckl | **siddhim76** | win 🥇 | 12/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2k5/p4p1p/1r2b2p/PB6/3pP2N/5P2/2PK1P2/R7 w - - 1 29">Link</a> | Bullet |
+| Saksooka1 | **siddhim76** | win 🥇 | 15/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r3kb1r/ppp1pppp/8/8/3nn3/4N3/PPP1bPPP/R1B1K2R w KQkq - 0 10">Link</a> | Blitz |
+| **siddhim76** | KiloVaiChess | checkmated ❌ | 15/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/ppN3kp/4Q3/2p5/4P3/3P2P1/PPP3qr/R5K1 w - - 2 29">Link</a> | Blitz |
+| **siddhim76** | ABDUL5762 | resigned ❌ | 15/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2r3k1/2p2pp1/2Kp4/3Pp3/2P1Q3/p6q/r7/8 w - - 0 32">Link</a> | Blitz |
+| Emmaaaaannnn | **siddhim76** | checkmated ❌ | 15/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3k1Q2/ppp1n2p/5N2/6B1/3r4/3p4/PPP2PPP/R3KB1R b KQ - 0 18">Link</a> | Blitz |
+| **siddhim76** | tyottomatuo | checkmated ❌ | 15/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/6k1/1P6/8/8/P2r4/4q2K w - - 1 48">Link</a> | Blitz |
 
 <!--END_SECTION:chessStats-->
 
