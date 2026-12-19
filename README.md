@@ -206,16 +206,16 @@ A part of my problem-solving and learning activities.
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 842 | 505 | 391 |
+| Current | 866 | 497 | 465 |
 | Best | 1376 | 767 | 1305 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| Abro_1 | **siddhim76** | win 🥇 | 16/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r2qkb1r/ppp1pppp/5n2/8/2npP3/6N1/PPPP1PPP/R1BQK2R w KQkq - 0 9">Link</a> | Blitz |
-| m27genius3 | **siddhim76** | checkmated ❌ | 16/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=Q7/1R6/k5K1/8/8/8/8/8 b - - 12 56">Link</a> | Blitz |
-| **siddhim76** | Csutai | win 🥇 | 16/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r1bk3r/ppp3bp/3p2p1/1N2p3/4N2P/3P4/PPP2PP1/R1BQK2R b KQ - 0 12">Link</a> | Bullet |
-| Saksooka1 | **siddhim76** | win 🥇 | 15/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r3kb1r/ppp1pppp/8/8/3nn3/4N3/PPP1bPPP/R1B1K2R w KQkq - 0 10">Link</a> | Blitz |
-| **siddhim76** | KiloVaiChess | checkmated ❌ | 15/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/ppN3kp/4Q3/2p5/4P3/3P2P1/PPP3qr/R5K1 w - - 2 29">Link</a> | Blitz |
+| **siddhim76** | KRISHGOYAL1 | timeout ❌ | 19/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/6kp/8/5pp1/8/5P2/r6P/6K1 w - - 0 38">Link</a> | Bullet |
+| DANNY_DCOSTA99 | **siddhim76** | win 🥇 | 19/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r1bqk3/ppp2pr1/2n3Bp/3p4/5b2/2P5/PP3PPP/RN2R1K1 b q - 1 16">Link</a> | Bullet |
+| HonestFig | **siddhim76** | win 🥇 | 19/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r3kb1r/ppp1p1p1/4p3/3n2p1/2P1p3/8/P1P2PPq/R2Q1RK1 w kq - 0 14">Link</a> | Bullet |
+| aatifmirza_09 | **siddhim76** | checkmated ❌ | 19/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4R1k1/pp3ppp/2p5/8/3r1P2/BP1b4/P2P1P1P/6K1 b - - 4 22">Link</a> | Bullet |
+| **siddhim76** | beginnerrongpi | win 🥇 | 19/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2Q3k1/5ppp/6b1/3p2B1/6P1/2PP3P/PrPK1P2/7R b - - 1 25">Link</a> | Bullet |
 
 <!--END_SECTION:chessStats-->
 
