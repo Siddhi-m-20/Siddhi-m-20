@@ -206,16 +206,16 @@ A part of my problem-solving and learning activities.
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 866 | 497 | 465 |
+| Current | 866 | 489 | 465 |
 | Best | 1376 | 767 | 1305 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
+| **siddhim76** | juantavarez | checkmated ❌ | 19/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/6pk/7p/1p6/4Rp2/3P1P1P/r5P1/1r1K4 w - - 5 35">Link</a> | Blitz |
 | **siddhim76** | KRISHGOYAL1 | timeout ❌ | 19/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/6kp/8/5pp1/8/5P2/r6P/6K1 w - - 0 38">Link</a> | Bullet |
 | DANNY_DCOSTA99 | **siddhim76** | win 🥇 | 19/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r1bqk3/ppp2pr1/2n3Bp/3p4/5b2/2P5/PP3PPP/RN2R1K1 b q - 1 16">Link</a> | Bullet |
 | HonestFig | **siddhim76** | win 🥇 | 19/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r3kb1r/ppp1p1p1/4p3/3n2p1/2P1p3/8/P1P2PPq/R2Q1RK1 w kq - 0 14">Link</a> | Bullet |
 | aatifmirza_09 | **siddhim76** | checkmated ❌ | 19/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4R1k1/pp3ppp/2p5/8/3r1P2/BP1b4/P2P1P1P/6K1 b - - 4 22">Link</a> | Bullet |
-| **siddhim76** | beginnerrongpi | win 🥇 | 19/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2Q3k1/5ppp/6b1/3p2B1/6P1/2PP3P/PrPK1P2/7R b - - 1 25">Link</a> | Bullet |
 
 <!--END_SECTION:chessStats-->
 
