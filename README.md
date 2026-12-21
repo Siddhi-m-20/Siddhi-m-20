@@ -206,16 +206,16 @@ A part of my problem-solving and learning activities.
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 866 | 489 | 465 |
+| Current | 866 | 497 | 459 |
 | Best | 1376 | 767 | 1305 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **siddhim76** | juantavarez | checkmated ❌ | 19/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/6pk/7p/1p6/4Rp2/3P1P1P/r5P1/1r1K4 w - - 5 35">Link</a> | Blitz |
-| **siddhim76** | KRISHGOYAL1 | timeout ❌ | 19/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/6kp/8/5pp1/8/5P2/r6P/6K1 w - - 0 38">Link</a> | Bullet |
-| DANNY_DCOSTA99 | **siddhim76** | win 🥇 | 19/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r1bqk3/ppp2pr1/2n3Bp/3p4/5b2/2P5/PP3PPP/RN2R1K1 b q - 1 16">Link</a> | Bullet |
-| HonestFig | **siddhim76** | win 🥇 | 19/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r3kb1r/ppp1p1p1/4p3/3n2p1/2P1p3/8/P1P2PPq/R2Q1RK1 w kq - 0 14">Link</a> | Bullet |
-| aatifmirza_09 | **siddhim76** | checkmated ❌ | 19/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4R1k1/pp3ppp/2p5/8/3r1P2/BP1b4/P2P1P1P/6K1 b - - 4 22">Link</a> | Bullet |
+| ShreyTakesTheW | **siddhim76** | timeout ❌ | 21/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r1k4r/ppp3pp/5n2/8/3Q3P/2P4K/PP3qP1/R1B4R b - - 0 22">Link</a> | Bullet |
+| Devansh38464 | **siddhim76** | timeout ❌ | 21/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4r3/5p2/6p1/4P3/1p1k2PP/1P1b4/P7/4R1K1 b - h3 0 34">Link</a> | Bullet |
+| rajkiran1995 | **siddhim76** | win 🥇 | 21/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/p2k2pp/2p5/1p6/3BQ3/1P3K2/r7/1R6 w - - 2 38">Link</a> | Bullet |
+| **siddhim76** | santhoshindia18 | win 🥇 | 21/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4rk2/2Q2pp1/7p/2N1p1q1/2P1P3/5P2/PP3P1P/1K2R3 b - - 0 27">Link</a> | Bullet |
+| **siddhim76** | blac-kshadow | win 🥇 | 21/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2rkr3/6pp/3Q4/p7/4P1N1/3P4/PPP3PP/1K1R1B1R b - - 1 24">Link</a> | Bullet |
 
 <!--END_SECTION:chessStats-->
 
