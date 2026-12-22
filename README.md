@@ -206,16 +206,16 @@ A part of my problem-solving and learning activities.
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 866 | 497 | 432 |
+| Current | 866 | 497 | 415 |
 | Best | 1376 | 767 | 1305 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **siddhim76** | sharjee3888 | checkmated ❌ | 22/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=rn2k2r/2p2p2/pp2p1pp/2b1P3/3qKP2/5QP1/7P/8 w kq - 0 25">Link</a> | Bullet |
-| Im_SanjayKumar | **siddhim76** | win 🥇 | 22/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=rnb4r/p4kpp/2pbpn2/8/2pPN3/5Q2/PPP2PPq/R4RK1 w - - 0 14">Link</a> | Bullet |
-| **siddhim76** | Roshan1704 | timeout ❌ | 22/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4k3/pp5p/8/6p1/8/2K5/P6P/2q5 w - - 0 42">Link</a> | Bullet |
-| **siddhim76** | OrewaAayu | repetition ⏸️ | 22/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/4pkb1/4p2p/4P1p1/6P1/r3KP2/5B1R/8 w - - 22 42">Link</a> | Bullet |
-| **siddhim76** | karthick_2204 | timeout ❌ | 22/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=1k2r3/ppq4p/3p3B/3B1p2/3p4/3P4/PPP2PPP/5RK1 w - - 0 25">Link</a> | Bullet |
+| FunMonster1 | **siddhim76** | bughousepartnerlose  | 22/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r3kb1r/ppp1pppp/4bn2/8/4P3/2NP1B2/PPP2P1P/R1BQKB1N w Qkq - 1 13">Link</a> | Blitz |
+| aditya-ranjan-1 | **siddhim76** | timeout ❌ | 22/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6r1/pp2k2p/4p3/8/3P2P1/1qP5/5P1P/2R1KB1R b - - 0 30">Link</a> | Bullet |
+| **siddhim76** | aadikrisnac | resigned ❌ | 22/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2kr1bnr/ppp3pp/8/5P2/3p1q2/3P4/PPP1KP2/5R2 w - - 2 15">Link</a> | Bullet |
+| loopy_lad | **siddhim76** | checkmated ❌ | 22/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=1k1r1r2/pQp3pp/3bp3/3p4/3P2PN/2P1B2P/P1P2P2/1R4K1 b - - 0 22">Link</a> | Bullet |
+| **siddhim76** | Teja0057 | win 🥇 | 22/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2k3n1/p4p1p/1p6/1Bnp4/3P1p2/2P2P1P/PPK4P/R6R b - - 1 26">Link</a> | Bullet |
 
 <!--END_SECTION:chessStats-->
 
