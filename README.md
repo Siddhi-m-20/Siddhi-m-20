@@ -206,16 +206,16 @@ A part of my problem-solving and learning activities.
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 866 | 497 | 399 |
+| Current | 844 | 497 | 383 |
 | Best | 1376 | 767 | 1305 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **siddhim76** | drcdxk | timeout ❌ | 22/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r3k1nr/pbpp3p/1p3pp1/2q1p3/2BnP3/1P1P2Q1/P1P2PPP/R1B1K1NR w KQkq - 1 11">Link</a> | Bullet |
-| SADAIYANDI | **siddhim76** | win 🥇 | 22/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/p2k1ppp/4pq2/r7/1r4P1/1PbP1P2/K1P1Q2P/1R3B1R w - - 12 25">Link</a> | Bullet |
-| hitennaiya11 | **siddhim76** | checkmated ❌ | 22/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2k4r/pQ1R1p1p/6p1/8/2P5/1P2P3/Pb3PPP/6K1 b - - 5 28">Link</a> | Bullet |
-| **siddhim76** | advait2601 | timeout ❌ | 22/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=rn6/p4pkp/6p1/8/3p1K2/2qPr2P/2nR2P1/5B1R w - - 1 30">Link</a> | Bullet |
-| **siddhim76** | ifnasvip | timeout ❌ | 22/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/7p/3kp1p1/p3p1P1/P3K2P/8/8 w - - 0 41">Link</a> | Bullet |
+| **siddhim76** | KOUSHIKSUSHWANTH | resigned ❌ | 23/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6k1/1N3p2/pp1B2pp/5b2/3K4/8/7P/2r5 w - - 2 36">Link</a> | Rapid |
+| AbhishekTiwari519 | **siddhim76** | timeout ❌ | 23/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=1r3k2/2p1b3/6q1/p1p5/1p2P1P1/1P1P4/1P3P2/5RK1 b - - 1 31">Link</a> | Bullet |
+| **siddhim76** | Johnpeterroche | timeout ❌ | 23/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=rnb1r1k1/p4p1p/6p1/1Bp5/8/4BPN1/P4KPP/b6R w - - 0 22">Link</a> | Bullet |
+| pus24 | **siddhim76** | win 🥇 | 23/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3R1br1/p1k1pNpp/2p1n3/8/1p6/PP4PP/1BP2PB1/2K5 w - - 0 26">Link</a> | Bullet |
+| **siddhim76** | smoothhhoperatorrrr | timeout ❌ | 23/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/p4p1p/1p1k1P2/1P2p1P1/4K3/P1P5/8 w - - 4 45">Link</a> | Bullet |
 
 <!--END_SECTION:chessStats-->
 
