@@ -206,16 +206,16 @@ A part of my problem-solving and learning activities.
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 866 | 497 | 415 |
+| Current | 866 | 497 | 399 |
 | Best | 1376 | 767 | 1305 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| FunMonster1 | **siddhim76** | bughousepartnerlose  | 22/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r3kb1r/ppp1pppp/4bn2/8/4P3/2NP1B2/PPP2P1P/R1BQKB1N w Qkq - 1 13">Link</a> | Blitz |
-| aditya-ranjan-1 | **siddhim76** | timeout ❌ | 22/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6r1/pp2k2p/4p3/8/3P2P1/1qP5/5P1P/2R1KB1R b - - 0 30">Link</a> | Bullet |
-| **siddhim76** | aadikrisnac | resigned ❌ | 22/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2kr1bnr/ppp3pp/8/5P2/3p1q2/3P4/PPP1KP2/5R2 w - - 2 15">Link</a> | Bullet |
-| loopy_lad | **siddhim76** | checkmated ❌ | 22/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=1k1r1r2/pQp3pp/3bp3/3p4/3P2PN/2P1B2P/P1P2P2/1R4K1 b - - 0 22">Link</a> | Bullet |
-| **siddhim76** | Teja0057 | win 🥇 | 22/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2k3n1/p4p1p/1p6/1Bnp4/3P1p2/2P2P1P/PPK4P/R6R b - - 1 26">Link</a> | Bullet |
+| **siddhim76** | drcdxk | timeout ❌ | 22/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r3k1nr/pbpp3p/1p3pp1/2q1p3/2BnP3/1P1P2Q1/P1P2PPP/R1B1K1NR w KQkq - 1 11">Link</a> | Bullet |
+| SADAIYANDI | **siddhim76** | win 🥇 | 22/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/p2k1ppp/4pq2/r7/1r4P1/1PbP1P2/K1P1Q2P/1R3B1R w - - 12 25">Link</a> | Bullet |
+| hitennaiya11 | **siddhim76** | checkmated ❌ | 22/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2k4r/pQ1R1p1p/6p1/8/2P5/1P2P3/Pb3PPP/6K1 b - - 5 28">Link</a> | Bullet |
+| **siddhim76** | advait2601 | timeout ❌ | 22/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=rn6/p4pkp/6p1/8/3p1K2/2qPr2P/2nR2P1/5B1R w - - 1 30">Link</a> | Bullet |
+| **siddhim76** | ifnasvip | timeout ❌ | 22/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/7p/3kp1p1/p3p1P1/P3K2P/8/8 w - - 0 41">Link</a> | Bullet |
 
 <!--END_SECTION:chessStats-->
 
