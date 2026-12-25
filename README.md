@@ -206,16 +206,16 @@ A part of my problem-solving and learning activities.
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 844 | 497 | 383 |
+| Current | 844 | 481 | 399 |
 | Best | 1376 | 767 | 1305 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **siddhim76** | KOUSHIKSUSHWANTH | resigned ❌ | 23/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6k1/1N3p2/pp1B2pp/5b2/3K4/8/7P/2r5 w - - 2 36">Link</a> | Rapid |
-| AbhishekTiwari519 | **siddhim76** | timeout ❌ | 23/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=1r3k2/2p1b3/6q1/p1p5/1p2P1P1/1P1P4/1P3P2/5RK1 b - - 1 31">Link</a> | Bullet |
-| **siddhim76** | Johnpeterroche | timeout ❌ | 23/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=rnb1r1k1/p4p1p/6p1/1Bp5/8/4BPN1/P4KPP/b6R w - - 0 22">Link</a> | Bullet |
-| pus24 | **siddhim76** | win 🥇 | 23/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3R1br1/p1k1pNpp/2p1n3/8/1p6/PP4PP/1BP2PB1/2K5 w - - 0 26">Link</a> | Bullet |
-| **siddhim76** | smoothhhoperatorrrr | timeout ❌ | 23/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/p4p1p/1p1k1P2/1P2p1P1/4K3/P1P5/8 w - - 4 45">Link</a> | Bullet |
+| **siddhim76** | Jayshah7685 | checkmated ❌ | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4b1k1/pp3nbp/2p2rp1/1P1n4/P4q2/6KP/6P1/8 w - - 1 32">Link</a> | Bullet |
+| suhas_dube_302 | **siddhim76** | win 🥇 | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/4k1pp/R1p5/4Np2/2P5/3P3P/P5P1/5K2 w - - 1 36">Link</a> | Bullet |
+| **siddhim76** | brotruck54 | repetition ⏸️ | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r1b1r3/pppp3p/3k4/6q1/8/2PQ4/PPP4P/4R2K b - - 13 27">Link</a> | Bullet |
+| Zeeeeeesh | **siddhim76** | win 🥇 | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=7r/p1p1kppp/1r3n2/8/3n4/1P1b4/Pb1P1PPP/3K4 w - - 0 25">Link</a> | Bullet |
+| mayurfisher | **siddhim76** | win 🥇 | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4k1r1/p6p/5pp1/8/4P3/4KP2/7q/8 w - - 0 41">Link</a> | Bullet |
 
 <!--END_SECTION:chessStats-->
 
