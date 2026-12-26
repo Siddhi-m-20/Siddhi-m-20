@@ -206,16 +206,16 @@ A part of my problem-solving and learning activities.
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 844 | 481 | 399 |
+| Current | 844 | 489 | 372 |
 | Best | 1376 | 767 | 1305 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **siddhim76** | Jayshah7685 | checkmated ❌ | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4b1k1/pp3nbp/2p2rp1/1P1n4/P4q2/6KP/6P1/8 w - - 1 32">Link</a> | Bullet |
-| suhas_dube_302 | **siddhim76** | win 🥇 | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/4k1pp/R1p5/4Np2/2P5/3P3P/P5P1/5K2 w - - 1 36">Link</a> | Bullet |
-| **siddhim76** | brotruck54 | repetition ⏸️ | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r1b1r3/pppp3p/3k4/6q1/8/2PQ4/PPP4P/4R2K b - - 13 27">Link</a> | Bullet |
-| Zeeeeeesh | **siddhim76** | win 🥇 | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=7r/p1p1kppp/1r3n2/8/3n4/1P1b4/Pb1P1PPP/3K4 w - - 0 25">Link</a> | Bullet |
-| mayurfisher | **siddhim76** | win 🥇 | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4k1r1/p6p/5pp1/8/4P3/4KP2/7q/8 w - - 0 41">Link</a> | Bullet |
+| arshimam | **siddhim76** | timeout ❌ | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r1b2rk1/p1p3n1/4p3/4PPN1/2pp2PP/8/PPP5/R4RK1 b - - 0 24">Link</a> | Bullet |
+| soprano7978 | **siddhim76** | win 🥇 | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=rnb1kbnr/ppp1pppp/8/3q4/8/8/PPPP1PPP/RNBQKBNR w KQkq - 0 3">Link</a> | Blitz |
+| **siddhim76** | boogalmu | timeout ❌ | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/pk6/4Np2/3b4/1P3P2/4P3/P1P5/2K5 w - - 0 36">Link</a> | Bullet |
+| justmendmymoves | **siddhim76** | win 🥇 | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r3k2r/3b2pp/2p5/1p1pP3/6P1/7P/P1QR4/2RK1q2 w kq - 0 31">Link</a> | Bullet |
+| yung_bing | **siddhim76** | checkmated ❌ | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=k1Q2b1r/p4ppp/1p6/2Np4/1P1P1Bn1/P1K2P2/6qP/8 b - - 1 31">Link</a> | Bullet |
 
 <!--END_SECTION:chessStats-->
 
