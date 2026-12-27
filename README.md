@@ -211,11 +211,11 @@ A part of my problem-solving and learning activities.
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
+| peripheral2902 | **siddhim76** | win 🥇 | 27/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=rnbqkb1r/pppppppp/8/8/PP6/2n5/2PPPPPP/R1BQKBNR w KQkq - 0 4">Link</a> | Daily |
 | arshimam | **siddhim76** | timeout ❌ | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r1b2rk1/p1p3n1/4p3/4PPN1/2pp2PP/8/PPP5/R4RK1 b - - 0 24">Link</a> | Bullet |
 | soprano7978 | **siddhim76** | win 🥇 | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=rnb1kbnr/ppp1pppp/8/3q4/8/8/PPPP1PPP/RNBQKBNR w KQkq - 0 3">Link</a> | Blitz |
 | **siddhim76** | boogalmu | timeout ❌ | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/pk6/4Np2/3b4/1P3P2/4P3/P1P5/2K5 w - - 0 36">Link</a> | Bullet |
-| justmendmymoves | **siddhim76** | win 🥇 | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r3k2r/3b2pp/2p5/1p1pP3/6P1/7P/P1QR4/2RK1q2 w kq - 0 31">Link</a> | Bullet |
-| yung_bing | **siddhim76** | checkmated ❌ | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=k1Q2b1r/p4ppp/1p6/2Np4/1P1P1Bn1/P1K2P2/6qP/8 b - - 1 31">Link</a> | Bullet |
+| Phdinbackchodi | **siddhim76** | win 🥇 | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r3k2r/3b2pp/2p5/1p1pP3/6P1/7P/P1QR4/2RK1q2 w kq - 0 31">Link</a> | Bullet |
 
 <!--END_SECTION:chessStats-->
 
