@@ -206,16 +206,16 @@ A part of my problem-solving and learning activities.
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 844 | 489 | 380 |
+| Current | 844 | 483 | 372 |
 | Best | 1376 | 767 | 1305 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| Metzzz666 | **siddhim76** | timeout ❌ | 30/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r1b1kb1r/p3qppp/n7/1Q6/8/2P5/PPK3PP/R5NR b kq - 2 19">Link</a> | Bullet |
-| **siddhim76** | The_OG_Emperor_7 | win 🥇 | 28/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/8/1RR5/8/k4B2/1p3K2/8 b - - 1 47">Link</a> | Bullet |
-| **siddhim76** | Aerial_1269 | win 🥇 | 28/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/8/8/Q7/kP6/P7/2K5 b - - 4 49">Link</a> | Bullet |
-| peripheral2902 | **siddhim76** | win 🥇 | 27/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=rnbqkb1r/pppppppp/8/8/PP6/2n5/2PPPPPP/R1BQKBNR w KQkq - 0 4">Link</a> | Daily |
-| arshimam | **siddhim76** | timeout ❌ | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r1b2rk1/p1p3n1/4p3/4PPN1/2pp2PP/8/PPP5/R4RK1 b - - 0 24">Link</a> | Bullet |
+| **siddhim76** | amit5535 | resigned ❌ | 31/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6k1/5p1p/4b1pP/nP2p3/3rP3/2KP4/P7/8 w - - 0 35">Link</a> | Blitz |
+| amit5535 | **siddhim76** | checkmated ❌ | 31/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3kr3/2Qb1r1p/5p2/3N2p1/8/P6P/1PPB1PP1/R3N1K1 b - - 0 29">Link</a> | Blitz |
+| yogeshmenariya | **siddhim76** | win 🥇 | 31/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4R3/pp3k2/2p2q1p/5b2/5Q1P/8/PPP3P1/2K5 w - - 1 26">Link</a> | Bullet |
+| **siddhim76** | naitik69123 | checkmated ❌ | 31/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r3kb1N/1ppb4/p1np1p2/8/4P3/2NP3p/PPP3qK/R1BQ1R2 w q - 1 18">Link</a> | Bullet |
+| **siddhim76** | PrajjwalGupta01 | timeout ❌ | 31/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r7/pp5p/6p1/2k2p2/1N3B2/2P5/PP3KPP/r7 w - - 4 36">Link</a> | Bullet |
 
 <!--END_SECTION:chessStats-->
 
